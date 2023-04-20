@@ -2,11 +2,11 @@ Here you can find everything that the Stumped mod has to offer.
 
 # Wood Types
 
-#### Stumped Wood Types:
+**Stumped Wood Types:**
 
 - [Araucaria](https://github.com/PollyThePancake/Stumped/wiki/Araucaria)
 
-#### Vanilla Wood Types:
+**Vanilla Wood Types:**
 
 - Oak
 - Spruce
