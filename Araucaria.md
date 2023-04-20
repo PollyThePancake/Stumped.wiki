@@ -1,5 +1,3 @@
-# Araucaria
-
 The the [araucaria](https://en.wikipedia.org/wiki/Araucaria_araucana) wood type is based off its real world equivilant, also known as a monkey puzzle tree.
 
 Here is a list of all the Araucaria blocks added in this mod:
