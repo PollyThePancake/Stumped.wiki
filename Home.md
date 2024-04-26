@@ -2,6 +2,8 @@
 
 Here you can find everything that the Stumped mod has to offer.
 
+<details> <summary><h4>Blocks:</h4></summary>
+
 | Block             | Araucaria                                                                                                                                |
 |-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | Planks            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/planks.png" width="100" height="100">         |
@@ -22,5 +24,18 @@ Here you can find everything that the Stumped mod has to offer.
 | Button            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/button.png" width="100" height="100">         |
 | Sapling           | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/sapling.png" width="100" height="100">        |
 | Potted<br>Sapling | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/potted_sapling.png" width="100" height="100"> |
+
+</details>
+
+<details>
+  <summary><h4>Items:</h4></summary>
+
+| Item              | Araucaria                                                                                                                                |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | Boat              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/boat.png" width="100" height="100">           |
 | Chest<br>Boat     | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/chest_boat.png" width="100" height="100">     |
+
+</details>
+
+
+
