@@ -2,8 +2,25 @@
 
 Here you can find everything that the Stumped mod has to offer.
 
-## Wood Types
-
-**New Wood Types:**
-
-- [Araucaria](https://github.com/PollyThePancake/Stumped/wiki/Araucaria)
+| Block             | Araucaria                                                                                                                                |
+|-------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Planks            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/planks.png" width="100" height="100">         |
+| Log               | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/log.png" width="100" height="100">            |
+| Stripped <br>Log  | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/stripped_log.png" width="100" height="100">   |
+| Wood              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/wood.png" width="100" height="100">           |
+| Stripped<br>Wood  | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/stripped_wood.png" width="100" height="100">  |
+| Leaves            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/leaves.png" width="100" height="100">         |
+| Slab              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/slab.png" width="100" height="100">           |
+| Stairs            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/stairs.png" width="100" height="100">         |
+| Sign              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/sign.png" width="100" height="100">           |
+| Hanging<br>Sign   | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/hanging_sign.png" width="100" height="100">   |
+| Door              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/door.png" width="100" height="100">           |
+| Trapdoor          | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/trapdoor.png" width="100" height="100">       |
+| Fence             | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/fence.png" width="100" height="100">          |
+| Fence<br>Gate     | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/fence_gate.png" width="100" height="100">     |
+| Pressure<br>Plate | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/pressure_plate.png" width="100" height="100"> |
+| Button            | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/button.png" width="100" height="100">         |
+| Sapling           | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/sapling.png" width="100" height="100">        |
+| Potted<br>Sapling | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/potted_sapling.png" width="100" height="100"> |
+| Boat              | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/boat.png" width="100" height="100">           |
+| Chest<br>Boat     | <img src="https://raw.githubusercontent.com/PollyThePancake/Stumped/main/renders/araucaria/chest_boat.png" width="100" height="100">     |
