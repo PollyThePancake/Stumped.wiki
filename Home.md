@@ -2,7 +2,7 @@
 
 Here you can find everything that the Stumped mod has to offer.
 
-<details> <summary><h4>Base Wood Blocks:</h4></summary>
+<details> <summary><h4>Wood Blocks:</h4></summary>
 
 | <img width="100" height="1"> | Araucaria | ??? | ??? | ??? | ??? |
 |:----------------------------:|:---------:|:---:|:---:|:---:|:---:|
